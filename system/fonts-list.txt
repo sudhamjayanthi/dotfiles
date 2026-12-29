@@ -1,0 +1,8 @@
+AppleColorEmoji.ttf
+DroidSansMNerdFontMono-Regular.otf
+DroidSansMNerdFontPropo-Regular.otf
+DroidSansMNerdFont-Regular.otf
+nothing-font.ttf
+NotoSans-Italic-VariableFont_wdth,wght.ttf
+Noto Sans Telugu Regular.ttf
+NotoSans-VariableFont_wdth,wght.ttf

@@ -1,0 +1,34 @@
+* {
+  font-family: 'Nothing', sans-serif;
+}
+
+window {
+  background-color: rgba(0, 0, 0, 0.9); /* Transparent black background */
+}
+
+button {
+  font-size: 20px; /* Slightly larger font size */
+  font-weight: bold;
+  color: #F1F1F1; /* Default white text */
+  background-color: #1B1D1F; /* Dark gray button background */
+  padding: 20px;
+  margin: 10px;
+  border-radius: 12px; /* Rounded corners */
+}
+
+button:hover {
+  background-color: #D71921; /* Red hover effect */
+}
+
+button:active {
+  transform: scale(0.95); /* Slight shrink on click */
+}
+
+#shutdown {
+  color: #D71921; /* Red accent for shutdown */
+}
+
+#reboot, #logout, #lock, #hibernate, #suspend {
+  color: #F1F1F1; /* Default white text for other buttons */
+}
+

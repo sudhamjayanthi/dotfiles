@@ -1,0 +1,145 @@
+// waybar in nothing design language
+[{
+  "name": "external",
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "spacing": 8,
+  "margin-top": 6,
+  "margin-left": 10,
+  "margin-right": 10,
+  "output": "HDMI-A-1",
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": [],
+  "modules-right": ["clock", "pulseaudio", "battery", "network", "bluetooth", "custom/power"],
+
+  "hyprland/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+      "1": "•",
+      "2": "••",
+      "3": "•••",
+      "4": "••••",
+      "5": "•••••"
+    },
+    "on-click": "activate"
+  },
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "format-alt": "{:%d/%m/%Y}"
+  },
+
+  "battery": {
+    "format": "BAT {capacity}%",
+    "format-charging": "⚡ {capacity}%",
+    "format-icons": ["", "", "", "", ""]
+  },
+
+  "network": {
+    "format-wifi": "WIFI",
+    "format-ethernet": "ETH",
+    "format-disconnected": "DISC",
+    "tooltip-format-wifi": "{essid}"
+  },
+
+  "pulseaudio": {
+    "format": "VOL {volume}%",
+    "format-muted": "MUTE",
+    "on-click": "GDK_BACKEND=x11 pavucontrol"
+  },
+
+  "bluetooth": {
+    "format": "BT",
+    "format-disabled": "BT OFF",
+    "format-connected": "BT CON",
+    "tooltip-format": "{controller_alias}\n{num_connections} connected",
+    "tooltip-format-connected": "{controller_alias}\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}",
+    "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_battery_percentage}",
+    "on-click": "blueman-manager"
+  },
+
+  "custom/power": {
+    "format": "⏻",
+    "on-click": "wlogout"
+  }
+},
+{
+  "name": "macbook",
+  "layer": "top",
+  "position": "top",
+  "height": 36,
+  "spacing": 8,
+  "margin-top": 6,
+  "margin-left": 16,
+  "margin-right": 16,
+  "fixed-center": true,
+  "output": "eDP-1",
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": ["custom/notch-gap"],
+  "modules-right": ["clock", "backlight", "pulseaudio", "battery", "network", "bluetooth", "custom/power"],
+
+  "hyprland/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+      "1": "•",
+      "2": "••",
+      "3": "•••",
+      "4": "••••",
+      "5": "•••••"
+    },
+    "on-click": "activate"
+  },
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "format-alt": "{:%d/%m/%Y}"
+  },
+
+  "battery": {
+    "format": "BAT {capacity}%",
+    "format-charging": "⚡ {capacity}%",
+    "format-icons": ["", "", "", "", ""]
+  },
+
+  "network": {
+    "format-wifi": "WIFI",
+    "format-ethernet": "ETH",
+    "format-disconnected": "DISC",
+    "tooltip-format-wifi": "{essid}"
+  },
+
+  "pulseaudio": {
+    "format": "VOL {volume}%",
+    "format-muted": "MUTE",
+    "on-click": "pavucontrol"
+  },
+
+  "backlight": {
+    "format": "BRI {percent}%",
+    "on-scroll-up": "brightnessctl set +5%",
+    "on-scroll-down": "brightnessctl set 5%-"
+  },
+
+  "bluetooth": {
+    "format": "BT",
+    "format-disabled": "BT OFF",
+    "format-connected": "BT CON",
+    "tooltip-format": "{controller_alias}\n{num_connections} connected",
+    "tooltip-format-connected": "{controller_alias}\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}",
+    "on-click": "blueman-manager"
+  },
+
+  "custom/power": {
+    "format": "⏻",
+    "on-click": "wlogout"
+  },
+
+  "custom/notch-gap": {
+    "exec": "printf ' '",
+    "interval": "once",
+    "tooltip": false
+  }
+}]

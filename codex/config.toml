@@ -1,0 +1,10 @@
+model = "gpt-5.1-codex-mini"
+model_reasoning_effort = "medium"
+[projects."/home/sdm/code"]
+trust_level = "trusted"
+
+[projects."/home/sdm"]
+trust_level = "trusted"
+
+[tui]
+status_line = ["model-with-reasoning", "current-dir", "context-used", "five-hour-limit", "weekly-limit", "used-tokens"]

@@ -1,0 +1,1 @@
+BOOT_IMAGE=(hd0,gpt5)/vmlinuz-6.19.14-400.asahi.fc42.aarch64+16k root=UUID=2f55007b-c8e5-4ce5-887a-358a4eecbc77 ro rootflags=subvol=root rootflags=subvol=root ipv6.disable=1 font=TER16X32 apple_dcp.show_notch=1 module_blacklist=macsmc_power initcall_blacklist=macsmc_power_driver_init

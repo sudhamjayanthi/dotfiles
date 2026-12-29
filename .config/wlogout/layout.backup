@@ -1,0 +1,36 @@
+{
+  "label": "Lock",
+  "action": "loginctl lock-session",
+  "text": "🔒 Lock",
+  "keybind": "l"
+}
+{
+  "label": "Hibernate",
+  "action": "systemctl hibernate",
+  "text": "🌙 Hibernate",
+  "keybind": "h"
+}
+{
+  "label": "Logout",
+  "action": "loginctl terminate-user $USER",
+  "text": "⎋ Logout",
+  "keybind": "e"
+}
+{
+  "label": "Shutdown",
+  "action": "systemctl poweroff",
+  "text": "⏻ Shutdown",
+  "keybind": "s"
+}
+{
+  "label": "Suspend",
+  "action": "systemctl suspend",
+  "text": "💤 Suspend",
+  "keybind": "u"
+}
+{
+  "label": "Reboot",
+  "action": "systemctl reboot",
+  "text": "🔄 Reboot",
+  "keybind": "r"
+}

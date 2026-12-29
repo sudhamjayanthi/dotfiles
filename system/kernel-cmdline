@@ -1,0 +1,1 @@
+root=UUID=2f55007b-c8e5-4ce5-887a-358a4eecbc77 ro rootflags=subvol=root rootflags=subvol=root ipv6.disable=1 font=TER16X32 apple_dcp.show_notch=1

@@ -1,0 +1,10 @@
+GRUB_DEFAULT=saved
+GRUB_DISABLE_SUBMENU=true
+GRUB_DISABLE_RECOVERY=true
+GRUB_CMDLINE_LINUX_DEFAULT="rootflags=subvol=root ipv6.disable=1 font=TER16X32 apple_dcp.show_notch=1"
+GRUB_DISTRIBUTOR="Fedora Linux Asahi Remix"
+GRUB_GFXMODE=auto
+GRUB_TERMINAL_INPUT="console"
+GRUB_TERMINAL_OUTPUT="gfxterm"
+GRUB_TIMEOUT=5
+GRUB_TIMEOUT_STYLE=menu

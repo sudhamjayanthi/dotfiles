@@ -1,0 +1,9 @@
+profile {
+  output eDP-1 disable
+  output "External Monitor" mode 1920x1080 position 0,0
+}
+
+profile nomad {
+  output eDP-1 enable scale 2
+}
+

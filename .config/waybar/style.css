@@ -1,0 +1,109 @@
+* {
+  font-family: "Nothing Font (5x7)", "JetBrainsMono Nerd Font", monospace;
+  font-size: 14px;
+  min-height: 0;
+}
+
+#waybar {
+  background: rgba(0, 0, 0, 0.8);
+  color: #F1F1F1;
+  border-radius: 12px;
+}
+
+/* Split eDP-1 into two visual bars around the notch gap */
+window#waybar.macbook {
+  background: transparent;
+  border-radius: 0;
+}
+
+window#waybar.macbook .modules-left,
+window#waybar.macbook .modules-right {
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 18px;
+  margin: 2px 0;
+  padding: 2px 8px;
+}
+
+window#waybar.macbook #custom-notch-gap {
+  background: transparent;
+  padding: 0 64px;
+  margin: 0;
+}
+
+window#waybar.macbook #workspaces,
+window#waybar.macbook #clock,
+window#waybar.macbook #battery,
+window#waybar.macbook #pulseaudio,
+window#waybar.macbook #network,
+window#waybar.macbook #custom-power,
+window#waybar.macbook #backlight,
+window#waybar.macbook #bluetooth {
+  background: #1B1D1F;
+  margin: 3px 2px;
+  padding: 2px 12px;
+  border-radius: 16px;
+}
+
+#workspaces {
+  background: #1B1D1F;
+  margin: 5px;
+  padding: 0 10px;
+  border-radius: 12px;
+}
+
+#workspaces button {
+  padding: 0 8px;
+  color: #F1F1F1;
+}
+
+#workspaces button.active {
+  color: #D71921;
+}
+
+#workspaces button:hover {
+  background: none;
+}
+
+#clock,
+#battery,
+#pulseaudio,
+#network,
+#custom-power,
+#backlight,
+#bluetooth {
+  background: #1B1D1F;
+  padding: 0 12px;
+  margin: 5px 2px;
+  border-radius: 12px;
+}
+
+#custom-power {
+  color: #F1F1F1;
+  background: #D71921;
+  margin-right: 5px;
+}
+
+window#waybar.macbook #custom-power {
+  color: #F1F1F1;
+  background: #D71921;
+  margin: 3px 2px;
+}
+
+#battery.charging {
+  color: #D71921;
+}
+
+#battery.warning:not(.charging) {
+  color: #D71921;
+  animation: blink 0.5s infinite;
+}
+
+@keyframes blink {
+  to {
+    color: #F1F1F1;
+  }
+}
+
+#bluetooth.connected {
+  color: #D71921;
+}
