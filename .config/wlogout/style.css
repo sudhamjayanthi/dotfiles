@@ -1,0 +1,84 @@
+* {
+  font-family: "Nothing Font (5x7)", "JetBrains Mono", monospace;
+}
+
+window {
+  background-color: rgba(0, 0, 0, 0.88);
+}
+
+button {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #F1F1F1;
+  background-color: #1B1D1F;
+  background-repeat: no-repeat;
+  background-position: center 36%;
+  background-size: 96px;
+  padding: 20px;
+  padding-top: 130px;
+  margin: 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: none;
+  text-shadow: none;
+  outline-style: none;
+}
+
+button:hover,
+button:focus {
+  background-color: #D71921;
+  border-color: #D71921;
+  color: #FFFFFF;
+}
+
+#lock {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/lock.svg"));
+}
+#lock:hover,
+#lock:focus {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/lock-hover.svg"));
+}
+
+#logout {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/logout.svg"));
+}
+#logout:hover,
+#logout:focus {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/logout-hover.svg"));
+}
+
+#suspend {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/suspend.svg"));
+}
+#suspend:hover,
+#suspend:focus {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/suspend-hover.svg"));
+}
+
+#hibernate {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/hibernate.svg"));
+}
+#hibernate:hover,
+#hibernate:focus {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/hibernate-hover.svg"));
+}
+
+#shutdown {
+  color: #D71921;
+  border: 1px solid rgba(215, 25, 33, 0.55);
+  background-image: image(url("/home/sdm/.config/wlogout/icons/shutdown.svg"));
+}
+#shutdown:hover,
+#shutdown:focus {
+  color: #FFFFFF;
+  background-image: image(url("/home/sdm/.config/wlogout/icons/shutdown-hover.svg"));
+}
+
+#reboot {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/reboot.svg"));
+}
+#reboot:hover,
+#reboot:focus {
+  background-image: image(url("/home/sdm/.config/wlogout/icons/reboot-hover.svg"));
+}

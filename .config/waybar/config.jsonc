@@ -62,7 +62,7 @@
 
   "custom/power": {
     "format": "⏻",
-    "on-click": "wlogout"
+    "on-click": "wlogout -m 170 -c 16 -r 16"
   }
 },
 {
@@ -134,7 +134,7 @@
 
   "custom/power": {
     "format": "⏻",
-    "on-click": "wlogout"
+    "on-click": "wlogout -m 170 -c 16 -r 16"
   },
 
   "custom/notch-gap": {

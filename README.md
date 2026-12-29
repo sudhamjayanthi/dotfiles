@@ -2,12 +2,25 @@
 
 Backup of desktop, shell, editor, and Apple Silicon (14" M1 Pro / J314) Linux configuration from Fedora Linux Asahi Remix 42 (kernel `6.19.14-400.asahi.fc42.aarch64+16k`), structured so an agent (e.g. `agy`) can restore or adapt it onto a fresh Fedora Asahi or Omarchy/Arch install.
 
+
+## Nothing OS Skin Showcase
+
+- **Waybar** — Dual-pill notch-split bar (`•  ••  •••  ••••  •••••`) in `Nothing Font (5x7)` with `#D71921` accents.
+- **wlogout** — Active dark graphite (`#1B1D1F`) overlay with custom 11×11 dot-matrix SVG icons (`.config/wlogout/icons/`, subtle ghost-dot grid, `#D71921` power glyph, white hover variants). Fixed GTK3 CSS (removed invalid `transform`, corrected font name to `"Nothing Font (5x7)"`).
+
+| Before (stock apps + sharp Hyprland) | After (Nothing OS frosted-glass preview) |
+| :---: | :---: |
+| ![Before showcase](screenshots/01-before-showcase.png) | ![Nothing OS showcase](screenshots/02-nothing-showcase.png) |
+
+![wlogout Nothing OS dot-matrix overlay](screenshots/04-wlogout-dotted.png)
+
 ## Layout
 
 - `.config/` — Hyprland, Waybar (including pre-notch-split backup), Kitty, Kanshi, wlogout, nwg-panel, i3, Neovim, btop, neofetch, GTK-3 bookmarks, OpenCode (`cli.json`, `package.json`, `bun.lock`), Cursor (`settings.json`), `mimeapps.list`, `monitors.xml`, `pavucontrol.ini`, `rygel.conf`, `user-dirs.dirs`, and wallpaper (`background`).
 - `home/` — `.bashrc`, `.bash_profile`, `.bash_logout`, `.profile`, `.gitconfig`, `.Xresources`, `.xintrc`.
 - `.fonts/` — Custom font files (67 MB: `AppleColorEmoji.ttf`, `DroidSansMNerdFont*`, `NotoSans*`, `nothing-font.ttf`).
 - `codex/` — `config.toml` (no auth/history/sessions).
+- `screenshots/` — Before/after Nothing OS skin & `wlogout` showcase images.
 - `scripts/` — Asahi battery scripts and playbook (`asahi-battery-audit.sh`, `ultra-battery-toggle.sh`, `update-asahi-kernel.sh`, `asahi-battery-ultra-playbook.md`).
 - `system/` — Reference snapshots only: `grub.default`, `kernel-cmdline`, `proc-cmdline.txt`, `fonts-list.txt`, and `rpm-packages.txt`.
 
