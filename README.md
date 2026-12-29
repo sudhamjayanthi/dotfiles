@@ -6,6 +6,7 @@ Backup of desktop, shell, editor, and Apple Silicon (14" M1 Pro / J314) Linux co
 
 - `.config/` — Hyprland, Waybar (including pre-notch-split backup), Kitty, Kanshi, wlogout, nwg-panel, i3, Neovim, btop, neofetch, GTK-3 bookmarks, OpenCode (`cli.json`, `package.json`, `bun.lock`), Cursor (`settings.json`), `mimeapps.list`, `monitors.xml`, `pavucontrol.ini`, `rygel.conf`, `user-dirs.dirs`, and wallpaper (`background`).
 - `home/` — `.bashrc`, `.bash_profile`, `.bash_logout`, `.profile`, `.gitconfig`, `.Xresources`, `.xintrc`.
+- `.fonts/` — Custom font files (67 MB: `AppleColorEmoji.ttf`, `DroidSansMNerdFont*`, `NotoSans*`, `nothing-font.ttf`).
 - `codex/` — `config.toml` (no auth/history/sessions).
 - `scripts/` — Asahi battery scripts and playbook (`asahi-battery-audit.sh`, `ultra-battery-toggle.sh`, `update-asahi-kernel.sh`, `asahi-battery-ultra-playbook.md`).
 - `system/` — Reference snapshots only: `grub.default`, `kernel-cmdline`, `proc-cmdline.txt`, `fonts-list.txt`, and `rpm-packages.txt`.
@@ -21,5 +22,5 @@ No secrets, tokens, auth files, keyrings, browser profiles, caches, `autokey` ph
    - They are from Fedora Asahi 42 with a specific root UUID.
    - To enable the **notch** on kernel 6.18.10+ / 6.19+, use **`appledrm.show_notch=1`** (NOT the old `apple_dcp.show_notch=1`). On a 14" M1 Pro, full panel height is `3024x1964` (top 74 px / 37 px logical at 2× is the notch area).
    - Do **not** re-add `module_blacklist=macsmc_power initcall_blacklist=macsmc_power_driver_init` on newer kernels that fix the macOS SMC firmware mismatch.
-3. **Fonts:** Reinstall the fonts listed in `system/fonts-list.txt` (e.g. `DroidSansMNerdFont`, `NotoSans`, `AppleColorEmoji`, `nothing-font`).
+3. **Fonts:** Copy `.fonts/*` → `~/.local/share/fonts/` (or `~/.fonts/`) and run `fc-cache -fv`. (`system/fonts-list.txt` lists them.)
 4. **Packages:** Use `system/rpm-packages.txt` as a reference checklist when reinstalling apps (note: the original Fedora 42 snapshot had duplicate RPM versions from an interrupted upgrade).
